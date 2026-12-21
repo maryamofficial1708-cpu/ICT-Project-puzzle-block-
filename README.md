@@ -79,7 +79,7 @@ The code was written with help from an AI tool (Claude) and then read, tested an
 Built with Python's tkinter and random libraries.
 
 Team
-Name	
+Name:	
 Memoona Khan Nasir,
 Maryam.
 
