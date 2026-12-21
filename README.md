@@ -78,8 +78,8 @@ Idea inspired by the mobile game Block Blast.
 The code was written with help from an AI tool (Claude) and then read, tested and explained by the team.
 Built with Python's tkinter and random libraries.
 Team
-Name	CMS ID
-Memoona Khan Nasir	585644
-Maryam	619475
+Name	
+Memoona Khan Nasir	
+Maryam	
 
 Instructor: Muhammad Ayan Baig | Fall 2026
