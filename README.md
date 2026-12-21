@@ -2,7 +2,7 @@ Puzzle Block
 
 A block puzzle game made with Python and tkinter. Drag shapes onto an 8 x 8 board and clear full rows and columns to score points. It has a Classic Mode and five levels.
 
-Made as a first-semester ICT (Application of Information, Communication and Technology) course project.
+We made this as our first-semester ICT (Application of Information, Communication and Technology) project.
 
 <!-- Add a screenshot or GIF here, for example: ![Gameplay](screenshots/gameplay.png) -->
 Features
