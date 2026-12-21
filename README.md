@@ -77,9 +77,10 @@ Credits
 Idea inspired by the mobile game Block Blast.
 The code was written with help from an AI tool (Claude) and then read, tested and explained by the team.
 Built with Python's tkinter and random libraries.
+
 Team
 Name	
 Memoona Khan Nasir,
-Maryam	
+Maryam.
 
 Instructor: Muhammad Ayan Baig | Fall 2026
